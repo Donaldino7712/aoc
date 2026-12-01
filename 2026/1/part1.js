@@ -11,8 +11,8 @@ input.forEach(l => {
 })
 
 // We convert the object into an array and sort it based on the amount
-// After it's sorted, we parse the numbers (as they were stored as strings)
-// and remove the amount as we no longer need it
+// After it's sorted, we only keep the first three elements,
+// and map the array to just the parsed numbers (as they were stored as strings)
 const sorted = Object.entries(amount)
   .sort((a, b) => b[1] - a[1])
   .filter((_, i) => i < 3)
