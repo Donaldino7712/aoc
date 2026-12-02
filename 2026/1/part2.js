@@ -1,7 +1,6 @@
 import { readFileSync } from "fs";
 const input = readFileSync(process.argv[2] ?? "input.txt")
-  .toString().split("\n")
-  .filter(l => l.length > 0);
+  .toString().split("\n").filter(l => l.length > 0);
 
 // We count how many times each number appeared { number: amount }
 const amount = {};
